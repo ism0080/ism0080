@@ -15,7 +15,7 @@ No activity tracked
 <!--START_SECTION:comicstrip-->
 <p align="center">
  <a href="https://xkcd.com/">
- <img src="https://imgs.xkcd.com/comics/internet_friends.png" />
+ <img src="https://imgs.xkcd.com/comics/landing_rockets.png" />
 </a>
 </p>
 <!--END_SECTION:comicstrip-->
